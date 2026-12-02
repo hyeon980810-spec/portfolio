@@ -159,8 +159,8 @@
   margin-bottom: 1rem;
 }
 .mm-pd-intro {
-  font-size: 1.1rem;
-  line-height: 1.6;
+  font-size: 1rem;
+  line-height: 1.7;
   color: var(--mm-fg);
   margin-bottom: 1.5rem;
 }
@@ -270,7 +270,6 @@
   .mm-pd-media { flex-basis: auto; width: 100%; }
 
   .mm-pd-title { font-size: 1.7rem; }
-  .mm-pd-intro { font-size: 1rem; }
 
   .mm-related { padding-top: 3rem; }
   .mm-related-title { font-size: 1.3rem; margin-bottom: 1rem; }
