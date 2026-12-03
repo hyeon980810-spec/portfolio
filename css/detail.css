@@ -138,7 +138,8 @@
 .mm-pd-figure.ratio-4-5 { aspect-ratio: 4 / 5; }
 .mm-pd-figure.ratio-1-1 { aspect-ratio: 1 / 1; }
 .mm-pd-figure.ratio-16-9 { aspect-ratio: 16 / 9; }
-.mm-pd-media img {
+.mm-pd-media img,
+.mm-pd-media video {
   width: 100%;
   height: auto;
   display: block;
