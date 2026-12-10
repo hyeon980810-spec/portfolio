@@ -144,6 +144,17 @@
   height: auto;
   display: block;
 }
+/* Text block placed between images (real text instead of a text image) */
+.mm-pd-media-text {
+  padding: 3rem 5%;
+}
+.mm-pd-media-text p {
+  font-size: 1rem;
+  line-height: 1.7;
+  color: var(--mm-fg);
+  margin-bottom: 1rem;
+}
+.mm-pd-media-text p:last-child { margin-bottom: 0; }
 
 /* Right column: independent, sticky info panel */
 .mm-pd-info {
